@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance System</title>
+    <link rel="stylesheet" href="attendance.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-clipboard-check"></i> Diiwaangelinta Ra'yiga</h1>
+        </header>
+        
+        <div class="main-content">
+            <section class="form-section">
+                <h2 class="section-title"><i class="fas fa-user-plus"></i> Diiwaan Geli Arday</h2>
+                
+                <form id="attendanceForm">
+                    <div class="form-group">
+                        <label for="studentName"><i class="fas fa-user"></i> Magaca Ardayga</label>
+                        <input type="text" id="studentName" placeholder="Geli magaca">
+                        <div class="error-message" id="nameError">Fadlan geli magaca</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="studentId"><i class="fas fa-id-card"></i> Lambarka Aqoonsiga</label>
+                        <input type="text" id="studentId" placeholder="Geli lambarka">
+                        <div class="error-message" id="idError">Fadlan geli lambarka</div>
+                    </div>
+                    
+                    <div class="buttons">
+                        <button type="submit" class="add-btn">
+                            <i class="fas fa-plus-circle"></i> Ku Dar
+                        </button>
+                        <button type="button" class="clear-btn" id="clearButton">
+                            <i class="fas fa-broom"></i> Nadiifi
+                        </button>
+                    </div>
+                </form>
+            </section>
+            
+            <section class="list-section">
+                <h2 class="section-title"><i class="fas fa-list-alt"></i> Liiska Ardayda</h2>
+                
+                <div class="list-header">
+                    <div>ID</div>
+                    <div>Magaca</div>
+                    <div>Tallaabo</div>
+                </div>
+                
+                <div class="attendance-list" id="attendanceList">
+                    <div class="empty-message" id="emptyMessage">
+                        <i class="fas fa-clipboard-list fa-2x"></i>
+                        <p>Ku dar ardayda marka hore</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="attendance.js"></script>
+     <script src="attendance.css"></script>
+</body>
+</html>
